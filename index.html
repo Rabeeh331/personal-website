@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #222;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #1f2937;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        /* Home */
+        .home {
+            min-height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .home-content {
+            max-width: 700px;
+        }
+
+        .home h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .home h1 span {
+            color: #2563eb;
+        }
+
+        .home p {
+            font-size: 19px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 7px;
+        }
+
+        .button:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 8%;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #2563eb;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .home h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>My Website</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+
+    <!-- Home -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+
+            <h1>Hello,<span>welcome</span></h1>
+
+            <p>
+                Welcome to my personal website.
+            </p>
+
+            <p>
+                Student | Developer | AI & ML Enthusiast
+            </p>
+
+            <a href="#about" class="button">
+                Explore My Profile
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section id="about">
+
+        <h2 class="title">About Me</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Education</h3>
+
+                <p>
+                    I am a BCA student interested in
+                    programming, technology and
+                    artificial intelligence.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Interests</h3>
+
+                <p>
+                    Web Development, Artificial Intelligence,
+                    Machine Learning and Robotics.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills -->
+    <section id="skills">
+
+        <h2 class="title">My Skills</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>HTML & CSS</h3>
+                <p>
+                    Creating simple and responsive websites.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>
+                    Python programming and basic projects.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>AI & ML</h3>
+                <p>
+                    Learning Artificial Intelligence
+                    and Machine Learning.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <h2 class="title">Contact Me</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Email</h3>
+
+                <p>
+                    rabeeurabe2005@gmail.com
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>GitHub</h3>
+
+                <p>
+                    github.com/Rabeeh331
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Your Name. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
